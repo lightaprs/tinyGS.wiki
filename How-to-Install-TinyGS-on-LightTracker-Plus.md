@@ -44,7 +44,7 @@ Then click on the "**Update**" button to start the update process.
 
 <img width="460" alt="image" src="https://github.com/lightaprs/LightLoRaAPRS/assets/48382675/c5d67dd4-6c10-4375-86a3-bf32c6a6498d">
 
-Your device will restart automatically if the update process completes successfully.
+Your device will restart automatically if the update process completes successfully. You can check out -> * [TinyGS Configuration](https://github.com/lightaprs/tinyGS/wiki/TinyGS-Configuration)
 
 ## Method 2: ESPTOOL - Firmware Upload via Web Interface
 
